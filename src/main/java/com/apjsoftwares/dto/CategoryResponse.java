@@ -17,6 +17,6 @@ public class CategoryResponse {
 	private String name;
 	private String description;
 	private Boolean isActive;
-	private Integer createdBy;
-	private Date createdOn;
+//	private Integer createdBy;
+//	private Date createdOn;
 }
